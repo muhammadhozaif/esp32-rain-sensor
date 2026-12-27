@@ -1,4 +1,4 @@
-# Basic Rain Sensor Monitor
+﻿# Basic Rain Sensor Monitor
 
 **Author:** Muhammad Hozaif
 **Institution:** Quaid-i-Azam University, Islamabad
@@ -9,7 +9,8 @@ This project is a simple hardware test to detect water using an ESP32 microcontr
 
 ## Hardware Requirements
 
-* **ESP32 Development Board** * **Rain Drop Sensor Module (YL-83):** Includes a conductive sensing pad and a signal processing board.
+* **ESP32 Development Board**
+* **Rain Drop Sensor Module (YL-83):** Includes a conductive sensing pad and a signal processing board.
 * **Jumper Wires**
 * **Micro-USB Cable**
 
@@ -33,9 +34,8 @@ This project is a simple hardware test to detect water using an ESP32 microcontr
 
 1. Wire the components according to the circuit connections above.
 2. Connect the ESP32 to your computer via USB.
-3. Open `RainSensor.ino` in the Arduino IDE.
+3. Open `Rain_detection.ino` in the Arduino IDE.
 4. Select your ESP32 board and the correct COM port.
 5. Click **Upload**.
 6. Open the **Serial Monitor** in the Arduino IDE and set the baud rate to **115200**.
 7. Place a drop of water on the YL-83 sensing pad. The Serial Monitor will output: `It's Raining`.
-
